@@ -1,0 +1,23 @@
+/* Light Room inspired layout for a planned Queens clinic. */
+body { background:#f8f8f2; }
+body::before, body::after { display:none; }
+.container { max-width:1220px; padding-inline:clamp(18px,4vw,68px); }
+nav { gap:14px; }
+.hero { grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:clamp(28px,7vw,100px); padding:clamp(38px,7vw,100px) 0; }
+.hero-left { min-width:0; }
+.hero h1 { font-size:clamp(2.8rem,5.8vw,5.8rem); line-height:1.02; letter-spacing:-.06em; max-width:12ch; }
+.hero h1 em { font-family:Georgia,serif; font-weight:400; }
+.hero-desc { max-width:46ch; line-height:1.65; }
+.hero-right { gap:0; background:#304426; border-radius:3px; padding:clamp(15px,3vw,40px); }
+.hero-right .info-card { background:transparent; border:0; border-radius:0; padding:17px 0; }
+.hero-right .info-card + .info-card { border-top:1px solid #829077; }
+.hero-right .info-card-label { color:#dbeac8; }
+.hero-right .info-card-value { color:#fff; font-size:clamp(1rem,2vw,1.45rem); }
+.hero-right .info-card-sub { color:#e4eedd; }
+.trust-line { flex-wrap:wrap; }
+.founder-banner,.service-item { border-radius:2px; }
+.services-grid { gap:0; border-top:2px solid var(--olive); }
+.service-item { border-width:0 0 1px; background:transparent; }
+a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid #92501b; outline-offset:3px; }
+@media(max-width:780px){.hero{grid-template-columns:1fr;gap:24px}.hero h1{max-width:15ch}.hero-right{padding:10px 22px}.hero-right .info-card{padding:15px 0}.hero-desc{max-width:56ch}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
