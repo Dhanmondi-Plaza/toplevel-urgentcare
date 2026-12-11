@@ -39,3 +39,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid #
   .nav-wrapper #hamburger-btn { position:absolute; right:0; top:50%; transform:translateY(-50%); z-index:15; min-width:44px; min-height:44px; }
   footer .footer-links { flex-wrap:wrap; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-a:not([hidden]) { animation: clinic-answer 240ms ease-out; }
+  @keyframes clinic-answer { from { opacity: .35; translate: 0 -4px; } }
+  .hero .info-card.accent { position: relative; }
+  .hero .info-card.accent::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 3px; background: currentColor; pointer-events: none; transform-origin: top; animation: opening-rule 700ms ease-out both; }
+  @keyframes opening-rule { from { transform: scaleY(0); } }
+}
