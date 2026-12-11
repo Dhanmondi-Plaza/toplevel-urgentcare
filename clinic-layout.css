@@ -21,3 +21,5 @@ nav { gap:14px; }
 a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid #92501b; outline-offset:3px; }
 @media(max-width:780px){.hero{grid-template-columns:1fr;gap:24px}.hero h1{max-width:15ch}.hero-right{padding:10px 22px}.hero-right .info-card{padding:15px 0}.hero-desc{max-width:56ch}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.building-card .building-tag { background:#374622; color:white; }
+.hours-card-label,.get-notified .contact-email { color:white; }
