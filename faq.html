@@ -94,6 +94,7 @@
 </style>
 <link rel="stylesheet" href="/fonts/brand.css">
 <link rel="stylesheet" href="/clinic-layout.css">
+<script src="/clinic-menu.js" defer></script>
 </head>
 <body>
 <div class="container">
@@ -107,7 +108,15 @@
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </div>
-    <div class="nav-badge">Opening Soon</div>
+    <div class="nav-badge">Planned clinic</div>
+  <details class="clinic-menu"><summary>Menu</summary><div>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="insurance.html">Insurance</a>
+      <a href="faq.html" class="active">FAQ</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div></details>
   </nav>
 
   <section class="page-hero"><p>Projected opening: spring 2027 · This clinic is not yet open.</p>
@@ -119,121 +128,121 @@
   <div class="faq-section">
     <div class="faq-section-label">Visiting us</div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-1" onclick="toggle(this)">
         Do I need an appointment?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>Walk-in visits are under consideration. The clinic is not open. Check back for the confirmed opening date and visit instructions.</p></div>
+      <div class="faq-a" hidden id="answer-1"><p>Walk-in visits are under consideration. The clinic is not open. Check back for the confirmed opening date and visit instructions.</p></div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-2" onclick="toggle(this)">
         What are your hours?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>The clinic has not opened. Operating hours are still to be confirmed. An opening date and operating hours have yet to be confirmed.</p></div>
+      <div class="faq-a" hidden id="answer-2"><p>The clinic has not opened. Operating hours are still to be confirmed. An opening date and operating hours have yet to be confirmed.</p></div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-3" onclick="toggle(this)">
         Where exactly are you located?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>We're on the 4th floor of DM Plaza at 167-14 Hillside Ave, Jamaica, Queens, NY 11432. The building has elevator access on every floor and is accessible by public transit. A full directions guide will be available at launch.</p></div>
+      <div class="faq-a" hidden id="answer-3"><p>We're on the 4th floor of DM Plaza at 167-14 Hillside Ave, Jamaica, Queens, NY 11432. The building has elevator access on every floor and is accessible by public transit. A full directions guide will be available at launch.</p></div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-4" onclick="toggle(this)">
         How long is the wait?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>Most patients are seen within 30–45 minutes of arrival. When our online check-in system launches, you'll be able to join the queue before you leave home, which significantly reduces in-office wait time.</p></div>
+      <div class="faq-a" hidden id="answer-4"><p>Most patients are seen within 30–45 minutes of arrival. When our online check-in system launches, you'll be able to join the queue before you leave home, which significantly reduces in-office wait time.</p></div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-5" onclick="toggle(this)">
         What should I bring to my visit?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>Bring a valid photo ID, your insurance card (if you have one), a list of any current medications, and a form of payment for any copays or self-pay fees. If you're a minor, a parent or guardian must accompany you.</p></div>
+      <div class="faq-a" hidden id="answer-5"><p>Bring a valid photo ID, your insurance card (if you have one), a list of any current medications, and a form of payment for any copays or self-pay fees. If you're a minor, a parent or guardian must accompany you.</p></div>
     </div>
   </div>
 
   <div class="faq-section">
     <div class="faq-section-label">Insurance & billing</div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-6" onclick="toggle(this)">
         What insurance do you accept?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>Insurance participation is still being confirmed. See our <a href="insurance.html">insurance and self-pay information</a>.</p></div>
+      <div class="faq-a" hidden id="answer-6"><p>Insurance participation is still being confirmed. See our <a href="insurance.html">insurance and self-pay information</a>.</p></div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-7" onclick="toggle(this)">
         What if I don't have insurance?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>Self-pay prices will be confirmed before opening.</p></div>
+      <div class="faq-a" hidden id="answer-7"><p>Self-pay prices will be confirmed before opening.</p></div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-8" onclick="toggle(this)">
         Do you bill insurance directly?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>Billing arrangements will be confirmed before opening.</p></div>
+      <div class="faq-a" hidden id="answer-8"><p>Billing arrangements will be confirmed before opening.</p></div>
     </div>
   </div>
 
   <div class="faq-section">
     <div class="faq-section-label">Treatment & care</div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-9" onclick="toggle(this)">
         When should I go to the ER instead of urgent care?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>If you're experiencing chest pain, difficulty breathing, signs of stroke (face drooping, arm weakness, speech difficulty), severe bleeding, loss of consciousness, or any life-threatening emergency — call 911 or go directly to the ER. Urgent care is for conditions that need prompt attention but are not life-threatening.</p></div>
+      <div class="faq-a" hidden id="answer-9"><p>If you're experiencing chest pain, difficulty breathing, signs of stroke (face drooping, arm weakness, speech difficulty), severe bleeding, loss of consciousness, or any life-threatening emergency — call 911 or go directly to the ER. Urgent care is for conditions that need prompt attention but are not life-threatening.</p></div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-10" onclick="toggle(this)">
         Can you treat children?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>Yes, we treat patients of all ages including children. A parent or legal guardian must be present and provide consent for any minor's treatment.</p></div>
+      <div class="faq-a" hidden id="answer-10"><p>Yes, we treat patients of all ages including children. A parent or legal guardian must be present and provide consent for any minor's treatment.</p></div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-11" onclick="toggle(this)">
         Can you prescribe medication?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>Yes. Our providers can prescribe non-controlled medications when clinically appropriate. We can send prescriptions electronically to any pharmacy. We do not prescribe controlled substances.</p></div>
+      <div class="faq-a" hidden id="answer-11"><p>Yes. Our providers can prescribe non-controlled medications when clinically appropriate. We can send prescriptions electronically to any pharmacy. We do not prescribe controlled substances.</p></div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-12" onclick="toggle(this)">
         Do you provide medical records?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>Yes. Visit summaries and records are available upon request. We can also send records to your primary care physician or a specialist with your written authorization.</p></div>
+      <div class="faq-a" hidden id="answer-12"><p>Yes. Visit summaries and records are available upon request. We can also send records to your primary care physician or a specialist with your written authorization.</p></div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-13" onclick="toggle(this)">
         What languages do you speak?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>The clinic plans to offer support in English, Bengali (বাংলা), Urdu, and Hindi. We want every patient to feel understood and comfortable, and we know that language is a big part of that. No interpreter needed.</p></div>
+      <div class="faq-a" hidden id="answer-13"><p>The clinic plans to offer support in English, Bengali (বাংলা), Urdu, and Hindi. We want every patient to feel understood and comfortable, and we know that language is a big part of that. No interpreter needed.</p></div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-14" onclick="toggle(this)">
         Is this related to Saireen Medical Group?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>Yes. Top Level Urgent Care was founded by Dr. Mohammed M. Rahman, who has practiced medicine in Queens for 25 years — 10 years in Woodhaven and nearly 15 years in Jamaica through Saireen Medical Group at 88-34 161st St. Top Level is an extension of that practice — same commitment to the community, with urgent care planned in Queens. Patients of Saireen Medical Group are always welcome.</p></div>
+      <div class="faq-a" hidden id="answer-14"><p>Yes. Top Level Urgent Care was founded by Dr. Mohammed M. Rahman, who has practiced medicine in Queens for 25 years — 10 years in Woodhaven and nearly 15 years in Jamaica through Saireen Medical Group at 88-34 161st St. Top Level is an extension of that practice — same commitment to the community, with urgent care planned in Queens. Patients of Saireen Medical Group are always welcome.</p></div>
     </div>
   </div>
 
   <div class="faq-section">
     <div class="faq-section-label">Community</div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">
+      <button class="faq-q" aria-expanded="false" aria-controls="answer-15" onclick="toggle(this)">
         Where exactly is DM Plaza?
         <svg class="faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="5,8 10,13 15,8"/></svg>
       </button>
-      <div class="faq-a"><p>DM Plaza is located at 167-14 Hillside Ave in Jamaica, Queens. Top Level Urgent Care is on the 4th floor with elevator access. The building also houses a restaurant, grocery store, and event space — all part of a community-focused development serving Jamaica and the surrounding neighborhoods.</p></div>
+      <div class="faq-a" hidden id="answer-15"><p>DM Plaza is located at 167-14 Hillside Ave in Jamaica, Queens. Top Level Urgent Care is on the 4th floor with elevator access. The building also houses a restaurant, grocery store, and event space — all part of a community-focused development serving Jamaica and the surrounding neighborhoods.</p></div>
     </div>
   <div class="still-q fade-up">
     <div class="still-q-text">
@@ -254,11 +263,14 @@
   </footer>
 </div>
 <script>
-  function toggle(btn) {
-    const item = btn.closest('.faq-item');
-    const wasOpen = item.classList.contains('open');
-    document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
-    if (!wasOpen) item.classList.add('open');
+  function toggle(button) {
+    const expand = button.getAttribute('aria-expanded') !== 'true';
+    document.querySelectorAll('.faq-q').forEach(control => {
+      const open = control === button && expand;
+      control.setAttribute('aria-expanded', String(open));
+      control.closest('.faq-item').classList.toggle('open', open);
+      document.getElementById(control.getAttribute('aria-controls')).hidden = !open;
+    });
   }
 </script>
 </body>
