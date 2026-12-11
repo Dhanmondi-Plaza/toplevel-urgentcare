@@ -1,0 +1,9 @@
+.footer-brand { max-width: 100%; min-width: 0; }
+.footer-brand img { display: block; max-width: 100%; height: auto; }
+.hours-card-label { color: white; }
+.get-notified .contact-email { color: white; }
+@media (max-width: 900px) {
+  nav { flex-wrap: wrap; gap: 8px; }
+  nav .nav-links { display: flex; flex-wrap: wrap; order: 3; width: 100%; }
+  nav .nav-links a { padding: 6px 8px; }
+}
