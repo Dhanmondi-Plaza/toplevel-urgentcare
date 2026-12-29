@@ -1,0 +1,22 @@
+[
+  {
+    "name": "site",
+    "port": 4173,
+    "serve": [
+      "python3",
+      "-m",
+      "http.server",
+      "4173",
+      "--bind",
+      "127.0.0.1"
+    ],
+    "routes": [
+      "/",
+      "/services.html",
+      "/insurance.html",
+      "/faq.html",
+      "/about.html",
+      "/contact.html"
+    ]
+  }
+]
