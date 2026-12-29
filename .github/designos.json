@@ -3,5 +3,12 @@
   "direction": "reassuring accessible medical information",
   "task": "Find services and contact information",
   "repo": "Dhanmondi-Plaza/toplevel-urgentcare",
-  "revision": "6b7c523703ae26e39be4b03774966f8571c7f523"
+  "revision": "6b7c523703ae26e39be4b03774966f8571c7f523",
+  "brief": [
+    "Find care details",
+    "hours|services|contact|insurance",
+    "walk-in|urgent care|clinic",
+    "a local care site with clear visit instructions",
+    "an ambiguous medical directory"
+  ]
 }
